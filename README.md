@@ -37,7 +37,6 @@ PaperNest is a quick-commerce website for school supplies, art supplies and gift
 1. Download or clone this repository.
 2. Double-click `index.html` to open it in a browser.
 
-Live site (GitHub Pages): *add your link here if you publish it*
 
 ## Files
 - `index.html` – page structure
